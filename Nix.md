@@ -63,3 +63,10 @@ error: attribute 'json-c' in selection path 'nixpkgs.json-c' not found
        Did you mean one of json_c or sonic?
 ...
 ```
+
+Some packages, e.g., Python-related ones, are grouped:
+
+```
+$ nix-env -qaA nixpkgs.python39Packages.pip
+python3.9-pip-22.0.4
+```
