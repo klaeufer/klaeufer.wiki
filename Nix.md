@@ -1,4 +1,4 @@
-## Rootless install on Raspberry Pi 3B (aarch64)
+## Rootless install on Raspberry Pi 3B (aarch64) and other Linux environments:
 
 These instructions seem to work:
 
