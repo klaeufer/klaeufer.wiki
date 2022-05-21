@@ -45,6 +45,13 @@ E.g., installing pipenv will not pull in python3.*
 
 ## Package naming conventions
 
+Some packages, e.g., Python-related ones, are grouped:
+
+```
+$ nix-env -qaA nixpkgs.python39Packages.pip
+python3.9-pip-22.0.4
+```
+
 Some packages are named slightly differently in Nix compared to Homebrew:
 
 ```
@@ -62,11 +69,4 @@ error: attribute 'jpeg' in selection path 'nixpkgs.jpeg' not found
 error: attribute 'json-c' in selection path 'nixpkgs.json-c' not found
        Did you mean one of json_c or sonic?
 ...
-```
-
-Some packages, e.g., Python-related ones, are grouped:
-
-```
-$ nix-env -qaA nixpkgs.python39Packages.pip
-python3.9-pip-22.0.4
 ```
