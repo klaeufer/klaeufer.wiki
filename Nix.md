@@ -16,6 +16,8 @@ Make sure the `nixpkgs` channel is configured:
 
 ```
 $ nix-channel --list
+
+
 nixpkgs https://nixos.org/channels/nixpkgs-unstable
 ```
 
@@ -30,4 +32,25 @@ Install:
 
 ```
 $ nix-env -iA nixpkgs.inxi
+```
+
+## Package naming conventions
+
+Some packages are named slightly differently in Nix compared to Homebrew:
+
+```
+error: attribute 'awk' in selection path 'nixpkgs.awk' not found
+       Did you mean one of ack, ark, atk, awf or aws?
+error: attribute 'docbook-xsl' in selection path 'nixpkgs.docbook-xsl' not found
+       Did you mean one of docbook_xsl or docbook5_xsl?
+error: attribute 'gnu-sed' in selection path 'nixpkgs.gnu-sed' not found
+       Did you mean one of gnused or unused?
+error: attribute 'gpatch' in selection path 'nixpkgs.gpatch' not found
+       Did you mean one of patch, catch, gnupatch, gpac or path?
+error: attribute 'jinja2-cli' in selection path 'nixpkgs.jinja2-cli' not found
+error: attribute 'jpeg' in selection path 'nixpkgs.jpeg' not found
+       Did you mean one of epeg, peg, ape, apg or bpkg?
+error: attribute 'json-c' in selection path 'nixpkgs.json-c' not found
+       Did you mean one of json_c or sonic?
+...
 ```
