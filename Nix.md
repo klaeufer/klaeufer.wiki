@@ -40,7 +40,7 @@ Show installed packages (similar to `brew leaves`):
 $ nix-env -q
 ```
 
-*Because all packages are self-contained closures, one needs to install manually all packages one wants to use. 
+*NOTE: Because all packages are self-contained closures, one needs to install manually all packages one wants to use. 
 E.g., installing pipenv will not pull in python3.*
 
 ## Package naming conventions
