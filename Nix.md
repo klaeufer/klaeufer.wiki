@@ -32,13 +32,15 @@ $ nix-env -qaA nixpkgs.inxi
 inxi-3.3.04-1
 ```
 
+Can also search at https://search.nixos.org/packages
+
 Install:
 
 ```
 $ nix-env -iA nixpkgs.inxi
 ```
 
-Show installed packages (similar to `brew leaves`):
+Show installed packages (similar to `brew leaves` but blazingly fast):
 
 ```
 $ nix-env -q
@@ -46,6 +48,14 @@ $ nix-env -q
 
 *NOTE: Because all packages are self-contained closures, one needs to install manually all packages one wants to use. 
 E.g., installing pipenv will not pull in python3.*
+
+Upgrade:
+
+```
+$ nix-env --upgrade
+```
+
+*NOTE: Currently, this will upgrade python 3.9 to 3.11.0a7. Need to figure out how to pin packages to stable versions.*
 
 ## Package naming conventions
 
@@ -74,3 +84,7 @@ error: attribute 'json-c' in selection path 'nixpkgs.json-c' not found
        Did you mean one of json_c or sonic?
 ...
 ```
+
+## References
+
+- [cheat sheet](https://nixos.wiki/wiki/Cheatsheet)
