@@ -1,3 +1,8 @@
+## TODO
+
+- How to pin packages: https://nixos.wiki/wiki/FAQ/Pinning_Nixpkgs
+- How to use home-manager for declarative package and dot-file management: https://github.com/nix-community/home-manager 
+
 ## Standard install
 
 Follow [these instructions](https://nixos.org/download.html).
@@ -7,6 +12,8 @@ Follow [these instructions](https://nixos.org/download.html).
 These instructions seem to work:
 
 - https://github.com/nix-community/nix-user-chroot
+
+This seems to be a good choice for Intel devcloud.
 
 ## Entering the Nix environment
 
