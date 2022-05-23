@@ -95,3 +95,4 @@ error: attribute 'json-c' in selection path 'nixpkgs.json-c' not found
 ## References
 
 - [cheat sheet](https://nixos.wiki/wiki/Cheatsheet)
+- [opinionated tutorial](https://nix.dev)
