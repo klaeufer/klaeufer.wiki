@@ -1,7 +1,7 @@
 ## TODO
 
 - How to pin packages: https://nixos.wiki/wiki/FAQ/Pinning_Nixpkgs
-- How to use home-manager for declarative package and dot-file management: https://github.com/nix-community/home-manager 
+- Compare home-manager and chezmoi for dot-file management
 
 ## Standard install
 
