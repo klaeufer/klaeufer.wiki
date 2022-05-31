@@ -2,9 +2,9 @@
 
 - How to pin packages: https://nixos.wiki/wiki/FAQ/Pinning_Nixpkgs
 - Compare home-manager and chezmoi for dot-file management
+- Can it replace sdkman?
 - Evaluate https://github.com/Mic92/nix-update
 - Evaluate tools recommended in https://news.ycombinator.com/item?id=23253533
-- Can it replace sdkman?
 
 ## Standard install
 
