@@ -92,6 +92,32 @@ error: attribute 'json-c' in selection path 'nixpkgs.json-c' not found
 ...
 ```
 
+## Using Nix declaratively with home-manager
+
+Perform a standalone home-manager installation following [these instructions](https://nix-community.github.io/home-manager).
+This will take some time (various minutes or more).
+
+Then edit the resulting `~/.config/nixpkgs/home.nix` and add all desired packages below the `home.homeDirectory` entry like so:
+
+```
+  home.packages = [
+    pkgs.emacs
+    pkgs.htop
+    pkgs.tree
+    pkgs.python39Packages.pip
+    pkgs.python39
+    ...
+  ]
+```
+
+To perform or update the environment corresponding to this configuration, especially the listed packages:
+
+```
+$ nix-channel --update
+$ home-manager switch
+```
+
+
 ## References
 
 - [cheat sheet](https://nixos.wiki/wiki/Cheatsheet)
