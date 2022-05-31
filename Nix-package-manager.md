@@ -27,8 +27,6 @@ Make sure the `nixpkgs` channel is configured:
 
 ```
 $ nix-channel --list
-
-
 nixpkgs https://nixos.org/channels/nixpkgs-unstable
 ```
 
