@@ -21,7 +21,7 @@ This seems to be a good choice for Intel devcloud.
 ./bin/nix-user-chroot-bin* ~/.nix bash -l
 ```
 
-## Using Nix imperatively like apt
+## Using Nix imperatively like apt (not recommended)
 
 Make sure the `nixpkgs` channel is configured:
 
@@ -92,7 +92,7 @@ error: attribute 'json-c' in selection path 'nixpkgs.json-c' not found
 ...
 ```
 
-## Using Nix declaratively with home-manager
+## Using Nix declaratively with home-manager (recommended)
 
 Perform a standalone home-manager installation following [these instructions](https://nix-community.github.io/home-manager).
 This will take some time (various minutes or more).
