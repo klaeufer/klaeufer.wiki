@@ -97,7 +97,7 @@ error: attribute 'json-c' in selection path 'nixpkgs.json-c' not found
 
 ## Using Nix declaratively with home-manager (recommended)
 
-Perform a standalone home-manager installation following [these instructions](https://nix-community.github.io/home-manager).
+Perform a *standalone* home-manager installation following [these instructions](https://nix-community.github.io/home-manager).
 This will take some time (various minutes or more).
 
 Then edit the resulting `~/.config/nixpkgs/home.nix` and add all desired packages below the `home.homeDirectory` entry like so:
