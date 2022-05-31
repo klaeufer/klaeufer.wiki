@@ -21,7 +21,7 @@ This seems to be a good choice for Intel devcloud.
 ./bin/nix-user-chroot-bin* ~/.nix bash -l
 ```
 
-## Searching for and installing packages
+## Using Nix imperatively like apt
 
 Make sure the `nixpkgs` channel is configured:
 
@@ -30,6 +30,8 @@ $ nix-channel --list
 nixpkgs https://nixos.org/channels/nixpkgs-unstable
 ```
 
+Now one can search for, install, and uninstall packages.
+
 Search:
 
 ```
@@ -37,7 +39,7 @@ $ nix-env -qaA nixpkgs.inxi
 inxi-3.3.04-1
 ```
 
-Can also search at https://search.nixos.org/packages
+(One can also search at https://search.nixos.org/packages.)
 
 Install:
 
