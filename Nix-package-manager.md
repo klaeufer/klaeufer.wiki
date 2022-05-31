@@ -21,7 +21,7 @@ This seems to be a good choice for Intel devcloud.
 After the installation, one can enter the Nix environment (required after every login):
 
 ```
-./bin/nix-user-chroot-bin* ~/.nix bash -l
+~/bin/nix-user-chroot-bin* ~/.nix bash -l
 ```
 
 ## Using Nix imperatively like apt (not recommended)
