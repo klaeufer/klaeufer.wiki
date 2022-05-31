@@ -4,6 +4,7 @@
 - Compare home-manager and chezmoi for dot-file management
 - Evaluate https://github.com/Mic92/nix-update
 - Evaluate tools recommended in https://news.ycombinator.com/item?id=23253533
+- Can it replace sdkman?
 
 ## Standard install
 
